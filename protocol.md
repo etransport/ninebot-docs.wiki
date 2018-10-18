@@ -86,9 +86,9 @@ Two wire UART 115200 8n1
 | 57 | any | wValue | - | - | + | ? | write reg 21 |
 | 57 | any | dAuth0, dAuth1, dReg69 | - | + | - | - | ? |
 | 58 | ? | ? | - | - | + | ? | Factory reset |
-| 58 | any | dAuth0, dAuth1, wUnused | - | + | - | - | Factory reset |
+| 58 | any | dAuth0, dAuth1, wUnused | - | + | - | - | Factory reset (total) |
 | 59 | ? | ? | - | + | - | ? | ? |
-| 5A | 'N' | 'S' | - | + | - | - | Factory reset "lite" |
+| 5A | 'N' | 'S' | - | + | - | - | User reset (pin and settings) |
 | 5C | any | dAuth, dValue, wUnused | - | + | - | - | write regs 29-30 |
 | 61 | ofs | bReadLen, bWriteLen, bWriteData[bWriteLen] | - | + | - | 01 ofs data[] | Read regs, write something |
 | 64 | any | bWriteLen, bWriteData[bWriteLen] | + | + | - | ? | ? |
