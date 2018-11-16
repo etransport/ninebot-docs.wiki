@@ -71,7 +71,7 @@ Two wire UART 115200 8n1
 | bCmd | bArg | bPayload[] | BLE | ESC | BMS | Response bCmd bArg bPayload[] | Description |
 | ---- | ---- | ---------- | --- | --- | --- | ----------------------------- | ----------- |
 | 01   | ofs  | [0] - len  |  +  | +   | +   | 01/04 (Xiaomi/Ninebot) ofs data[len] | Read register(s). ofs is in 16-bit words|
-| 02   | ofs  | data[]     | -   | +   | +   | 02/05 ofs - | Write register(s) |
+| 02   | ofs  | data[]     | -   | +   | +   | 02/05 ofs bResult | Write register(s) |
 | 03   | ofs  | data[]     | -   | +   | +   | None | Write register(s) w/o response |
 | 05   | ofs_l| [0] ofs_h, [1] len| - | + | - | 05 ofs_l {ofs_h,data} | Read registers extended |
 | 07 | any | dUpdateSize | + | + | + | 07/0B bResult - | Start firmware update |
