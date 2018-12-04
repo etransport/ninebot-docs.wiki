@@ -68,28 +68,38 @@ Two wire UART 115200 8n1
 * wChecksumLE - little-endian checksum, 0xFFFF xor (16-bit sum of bytes <bLen bAddr bCmd bPayload[]>)
 
 ### Commands
-| bCmd | bArg | bPayload[] | BLE | ESC | BMS | Response bCmd bArg bPayload[] | Description |
-| ---- | ---- | ---------- | --- | --- | --- | ----------------------------- | ----------- |
-| 01   | ofs  | [0] - len  |  +  | +   | +   | 01/04 (Xiaomi/Ninebot) ofs data[len] | Read register(s). ofs is in 16-bit words|
-| 02   | ofs  | data[]     | -   | +   | +   | 02/05 ofs bResult | Write register(s) |
-| 03   | ofs  | data[]     | -   | +   | +   | None | Write register(s) w/o response |
-| 05   | ofs_l| [0] ofs_h, [1] len| - | + | - | 05 ofs_l {ofs_h,data} | Read registers extended |
-| 07 | any | dUpdateSize | + | + | + | 07/0B bResult - | Start firmware update |
-| 08 | idx | data[] | + | + | + | 08/0B bResult - | Write update |
-| 09 | any | dChecksum | + | + | + | 09/0B bResult - | Finish update |
-| 0A | any | - | + | + | + | - | Reboot after update |
-| 18 | 10 | bNewSN[], dAuth | - | + | + | 18 bResult - | Program serial number |
-| 50 | any | bDevName[] | + | + | - | - | Set device name |
-| 52 | ? | ? | - | - | + | 01 30 wStatus | Refresh status |
-| 54 | ? | ? | - | - | + | - | ? |
-| 55 | ? | ? | - | - | + | 55 30 {regs 30-35}  | ? |
-| 57 | any | wValue | - | - | + | ? | write reg 21 |
-| 57 | any | dAuth0, dAuth1, dReg69 | - | + | - | - | ? |
-| 58 | ? | ? | - | - | + | ? | Factory reset |
-| 58 | any | dAuth0, dAuth1, wUnused | - | + | - | - | Factory reset (total) |
-| 59 | ? | ? | - | + | - | ? | ? |
-| 5A | 'N' | 'S' | - | + | - | - | User reset (pin and settings) |
-| 5C | any | dAuth, dValue, wUnused | - | + | - | - | write regs 29-30 |
-| 61 | ofs | bReadLen, bWriteLen, bWriteData[bWriteLen] | - | + | - | 01 ofs data[] | Read regs, write something |
-| 64 | any | bWriteLen, bWriteData[bWriteLen] | + | + | - | ? | ? |
-| 65 | any | bWriteLen, bWriteData[bWriteLen] | - | + | - | ? | same |
+| bCmd | bArg | bPayload[] | BLE | ESC | BMS | Model | Response bCmd bArg bPayload[] | Description |
+| ---- | ---- | ---------- | --- | --- | --- | ----- | ----------------------------- | ----------- |
+| 01   | ofs  | [0] - len  |  +  | +   | +   | Xiaomi | 01 ofs data[len] | Read register(s). ofs is in 16-bit words|
+| 01   | ofs  | [0] - len  |  +  | +   | +   | Ninebot | 04 ofs data[len] | Read register(s). ofs is in 16-bit words|
+| 02   | ofs  | data[]     | -   | +   | +   | Xiaomi | 02 ofs bResult | Write register(s) |
+| 02   | ofs  | data[]     | -   | +   | +   | Ninebot | 05 ofs bResult | Write register(s) |
+| 03   | ofs  | data[]     | -   | +   | +   | All | None | Write register(s) w/o response |
+| 05   | ofs_l| [0] ofs_h, [1] len| - | + | - | All | 05 ofs_l {ofs_h,data} | Read registers extended |
+| 07 | any | dUpdateSize | - | + | + | Xiaomi | 07 bResult - | Start firmware update |
+| 07 | any | dUpdateSize | + | - | - | Xiaomi | 07 bResult bDummy | Start firmware update |
+| 07 | any | dUpdateSize | + | + | + | Ninebot | 0B bResult - | Start firmware update |
+| 08 | idx | data[] | - | + | + | Xiaomi | 08 bResult - | Write update |
+| 08 | idx | data[] | + | - | - | Xiaomi | 08 bResult bDummy | Write update |
+| 08 | idx | data[] | + | + | + | Ninebot | 0B bResult - | Write update |
+| 09 | any | dChecksum | - | + | + | Xiaomi | 09 bResult - | Finish update |
+| 09 | any | dChecksum | + | - | - | Xiaomi | 09 bResult bDummy | Finish update |
+| 09 | any | dChecksum | + | + | + | Ninebot | 0B bResult - | Finish update |
+| 0A | any | - | + | + | + | - | All | Reboot after update |
+| 18 | 10 | bNewSN[], dAuth | - | + | + | All |  18 bResult - | Program serial number |
+| 50 | any | bDevName[] | + | + | - | - | All | Set device name |
+| 52 | ? | ? | - | - | + | 01 30 wStatus | All | Refresh status |
+| 54 | ? | ? | - | - | + | - | All | ? |
+| 55 | ? | ? | - | - | + | 55 30 {regs 30-35}  | All | ? |
+| 57 | any | wValue | - | - | + | ? | All | write reg 21 |
+| 57 | any | dAuth0, dAuth1, dReg69 | - | + | - | - | All | ? |
+| 58 | ? | ? | - | - | + | ? | All | Factory reset |
+| 58 | any | dAuth0, dAuth1, wUnused | - | + | - | - | All | Factory reset (total) |
+| 59 | ? | ? | - | + | - | ? | All | ? |
+| 5A | 'N' | 'S' | - | + | - | - | All | User reset (pin and settings) |
+| 5C | any | dAuth, dValue, wUnused | - | + | - | - | All | write regs 29-30 |
+| 61 | ofs | bReadLen, bHeadDataLen, bHeadData[bHeadDataLen] | - | + | - | All | 01 ofs data[] | Read regs, update head inputs |
+| 64 | any | bDataLen, bThrottle, bBrake, wUnkn [, wBLEFwVersion] | - | + | - | ? | All | Update head inputs |
+| 64 | any | bDataLen, bFlags, bBattLevelBars, bHeadlightLevel, bBeeps | + | - | - | ? | M365 | Update head outputs |
+| 64 | any | bDataLen, bFlags, bBattLevelBars, bHeadlightLevel, bBeeps, wSpeed | + | - | - | ? | M365 Pro | Update head outputs |
+| 65 | any | bDataLen, bThrottle, bBrake, wUnkn [, wBLEFwVersion] | - | + | - | ? | All | Update head inputs |
