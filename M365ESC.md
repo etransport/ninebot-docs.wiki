@@ -1,8 +1,13 @@
 ## Xiaomi M365 ESC (motor controller)
 ### Hardware
-* ST STM32F103C8T6 MCU
+ Ref | Name | Manufacturer | Function
+-----|------|--------------|-------------
+ U3 | TPS563200 | TI | DC-DC step-down converter (12V->5V)
+ U4 | TPS54160A | TI | DC-DC step-down converter (VBAT->12V)
+ U5 | TPS78233 | TI | 3.3V DC-DC step-down converter (5V->3V)
+ U6 | STM32F103C8T6 | ST | Cortex-M3 MCU
 
-### I/O ports
+### MCU I/O ports
  I/O  | Pin | Mode | Periph | Function 
 ----- | --- | ---- | ------ | --------
  PD1  |  6  | OPP  | -      | LED      
