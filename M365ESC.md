@@ -54,7 +54,7 @@
  4 | Boot: WriteUpdConfig failed
  5 | Boot: App MSP invalid
  6 | Boot: Update MSP invalid
- 10 | No communication with head board
+ 10 | No communication with BLE board
  11 | Motor phase A current out of range
  12 | Motor phase B current out of range
  13 | Motor phase C current out of range
