@@ -93,10 +93,10 @@ Two wire UART 115200 8n1
 | 54 | ? | ? | - | - | + | All | - | ? |
 | 55 | ? | ? | - | - | + | All | 55 30 {regs 30-35} | ? |
 | 57 | any | wValue | - | - | + | ? | All | write reg 21 |
-| 57 | any | dAuth0, dAuth1, dReg69 | - | + | - | All | - | ? |
+| 57 | any | dAuth0, dAuth1, dReg69 | - | + | - | All | - | Activate (with speed limit) |
 | 58 | ? | ? | - | - | + | All | ? | Factory reset |
 | 58 | any | dAuth0, dAuth1, wUnused | - | + | - | All | - | Factory reset (total) |
-| 59 | ? | ? | - | + | - | All | ? | ? |
+| 59 | ? | ? | - | + | - | All | ? | Activate (without limit) |
 | 5A | 'N' | 'S' | - | + | - | All | - | User reset (pin and settings) |
 | 5C | any | dAuth, dOdometer, wUnused | - | + | - | All | - | Set odometer |
 | 61 | ofs | bReadLen, bHeadDataLen, bHeadData[bHeadDataLen] | - | + | - | All | 01 ofs data[] | Read regs, update head inputs |
