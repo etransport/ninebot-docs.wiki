@@ -25,6 +25,7 @@
  23 | Internal BMS not activated (has default S/N)
  24 | Supply voltage out of range
  27 | ESC config invalid
+ 32 | No communication with IoT device
  35 | ESC not activated (has default S/N)
  36 | Internal BMS - ???
  37 | Internal BMS - ???
@@ -76,6 +77,7 @@ Index | Size | Writable | Description
  69 | 2 | - | ?
  70 | 2 | + | Lock command (write 1 to lock)
  71 | 2 | + | Unlock command (write 1 to unlock)
+ 72 | 2 | + | Speed limit
  74 | 2 | + | ?
  75 | 2 | + | Eco mode
  78 | 2 | + | Reboot command (write 1 to reboot)
