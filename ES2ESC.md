@@ -91,7 +91,7 @@ Index | Size | Writable | Description
  B2 | 2 | - | ESC status
  B3 | 2 | - | ?
  B4 | 2 | - | Battery level, %
- B5 | 2 | - | Speed, m/s
+ B5 | 2 | - | Speed, 100m/h (1=0.1km/h)
  B6 | 2 | - | Average speed
  B7 | 4 | - | Total mileage, m
  B9 | 2 | - | Trip distance, m*10
