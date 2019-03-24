@@ -35,8 +35,8 @@
  42 | No communication with internal BMS
  43 | External BMS config invalid
  44 | External BMS not activated (has default S/N)
- 45 | Internal BMS status.14 - ???
- 46 | External BMS status.14 - ???
+ 45 | Internal BMS deep cell discharge
+ 46 | External BMS deep cell discharge
  47 | Internal BMS - ???
  48 | External BMS - ???
  49 | Internal BMS firmware version mismatch
