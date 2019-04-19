@@ -32,7 +32,7 @@
  38 | Charging overcurrent
  39 | Internal battery overheat
  41 | External battery overheat
- 42 | No communication with internal BMS
+ 42 | No communication with external BMS
  43 | External BMS config invalid
  44 | External BMS not activated (has default S/N)
  45 | Internal BMS deep cell discharge
