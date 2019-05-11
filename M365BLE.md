@@ -12,4 +12,12 @@
  AIN4 |  7  | AIN  | ADC    | Brake position sensor
  AIN5 |  8  | AIN  | ADC    | ?
  AIN6 |  9  | AIN  | ADC    | ?
+ P0.09 | 15 | O | GPIO | Beeper
+ P0.10 | 16 | O | GPIO | Headlight
+ P0.21 | 40 | O | GPIO | Bar LED 1 green
+ P0.29 | 48 | O | GPIO | Bar LED 1 white
+ P0.00 | 4 | O | GPIO | Bar LED 2
+ P0.30 | 30 | O | GPIO | Bar LED 3
+ P0.14 | 20 | O | GPIO | Bar LED 4
+
        
