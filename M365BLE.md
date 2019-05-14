@@ -3,7 +3,24 @@
  Ref | Name | Manufacturer | Function
 -----|------|--------------|---------
  U1 | nRF51822 | Nordic Semiconductor | Cortex-M0 MCU with BLE
- U4 | ? | ? | Replacement: AP3032. CC step-up white LED driver (5V->up to 36V)
+ U4 | ? | ? | CC step-up white LED driver (5V->up to 36V)
+
+### U4 alternatives
+The U4 wasn't identified yet. The list below contains pin- and Vref-compatible alternatives:
+
+ Name | Marking | Tested
+------|---------|-------
+ AP3032 | GJL | +
+ HT7938 | 7938 | -
+ HT7939 | 7939 | -
+ HT7939A-1 | 39A-1 | -
+ HT7939A-2 | 39A-2 | -
+ DIO5661 | 61YW | -
+ SP6699 | PB | -
+ MT9201 | B9HBDC | -
+ WD3139 | B39F | -
+ SGM3732 | SKAxx | -
+ MP3302 | ? | -
 
 ### MCU I/O ports
  I/O  | Pin | Mode | Periph | Function 
