@@ -17,7 +17,7 @@ The U4 wasn't identified yet. The list below contains pin- and Vref-compatible a
  HT7939A-2 | 39A-2 | -
  DIO5661 | 61YW | -
  SP6699 | PB | -
- MT9201 | B9HBDC | -
+ MT9201 | B9HBxx | + Used in Aliexpress clones
  WD3139 | B39F | -
  SGM3732 | SKAxx | -
  MP3302 | ? | -
