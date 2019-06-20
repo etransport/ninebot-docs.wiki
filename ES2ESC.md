@@ -8,6 +8,40 @@
 0801C000 | app_config
 0801F800 | upd_config
 
+### MCU I/O ports
+ I/O  | Pin | Mode | Periph | Function 
+----- | --- | ---- | ------ | --------
+ PA0  | 10  | AIN  | ADC1   | ESC temperature NTC - not installed
+ PA1  | 11  | AIN  | ADC1   | Motor supply rail V
+ PA6  | 16  | AIN  | ADC1   | Int battery V
+ PA7  | 17  | AIN  | ADC1   | Ext battery V
+ PB2  | 20  | AIN  | ?      | BOOT1 10k to GND
+ PD0  |  5  | OPP  | -      | Ext battery FET
+ PD1  |  6  | OPP  | -      | Int battery FET
+ PB9  | 46  | AFOD | TIM2   | Tail light
+ PB4  | 40  | IN   | TIM3   | HALL_A
+ PB5  | 41  | IN   | TIM3   | HALL_B
+ PB0  | 18  | IN   | TIM3   | HALL_C
+ PB3  | 39  | AFPP | DMA1   | Bottom lights? J4.blue
+ PA15 | 38  | OPP  | -      | LED
+ PA8  | 29  | AFPP | TIM1   | MOTOR_H_A
+ PA9  | 30  | AFPP | TIM1   | MOTOR_H_B
+ PA10 | 31  | AFPP | TIM1   | MOTOR_H_C
+ PB13 | 26  | AFPP | TIM1   | MOTOR_L_A
+ PB14 | 27  | AFPP | TIM1   | MOTOR_L_B
+ PB15 | 28  | AFPP | TIM1   | MOTOR_L_C
+ PA11 | 32  | OPP  | -      | PS_HOLD
+ PA12 | 33  | IN   | -      | Power button
+ PA3  | 13  | AIN  | ADC1/2 | IA
+ PA4  | 14  | AIN  | ADC1/2 | IB
+ PA5  | 15  | AIN  | ADC1/2 | IC
+ PA2  | 12  | AFOD | USART2 | BLE RxTx "port 1", 115200
+ PB10 | 21  | AFPP | USART3 | INT BMS TxD, 115200, "port 0"
+ PB11 | 22  | IN   | USART3 | INT BMS RxD
+ PB6  | 42  | AFOD | USART1 | EXT BMS TxD, 115200, "port 2"
+ PB7  | 43  | IN   | USART1 | EXT BMS RxD
+
+
 ### Error codes
  Code | Description
  ---- | ------------
