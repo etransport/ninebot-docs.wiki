@@ -1,10 +1,13 @@
 ## Ninebot ES2 BMS (battery management system)
 
 ### Hardware
+Whole bms is split into two separate boards, upper part is low-power and consists of
 * ST STM8L151K6T6 MCU
 * TI BQ7693003 Li battery AFE
 * Ricoh R5434D40xA Li battery secondary protector (earlier models)
 * 3x 1.5mm pitch double row 8 pin connector
+Second part consists mostly of charge/discharge mosfets circuitry
+
 
 ### Registers
 Index | Size | Description
@@ -35,7 +38,7 @@ Index | Size | Description
 47 | 02 | Cell 8 voltage, mV
 48 | 02 | Cell 9 voltage, mV
 49 | 02 | Cell 10 voltage, mV
-51 | 02 | Config straps, .0 - PC5, .1 - PC6
+51 | 02 | Config straps?
 70 | 0C | Activation data (MCU UID copy)
 
 #### 30 Status register
