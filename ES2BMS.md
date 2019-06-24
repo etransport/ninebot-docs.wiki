@@ -6,6 +6,7 @@ Whole bms is split into two separate boards, upper part is low-power and consist
 * TI BQ7693003 Li battery AFE
 * Ricoh R5434D40xA Li battery secondary protector (earlier models)
 * 3x 1.5mm pitch double row 8 pin connector
+
 Second part consists mostly of charge/discharge mosfets circuitry
 
 
