@@ -4,7 +4,7 @@
 -----|------|--------------|-------------
  U3 | TPS563200 | TI | DC-DC step-down converter (12V->5V)
  U4 | TPS54160A | TI | DC-DC step-down converter (VBAT->12V)
- U5 | TPS78233 | TI | 3.3V DC-DC step-down converter (5V->3V)
+ U5 | SPX3819M5-L-3-3 | Exar | 3.3V LDO (5V->3V)
  U6 | STM32F103C8T6 | ST | Cortex-M3 MCU
 
 ### MCU I/O ports
