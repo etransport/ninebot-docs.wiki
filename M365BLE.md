@@ -34,7 +34,7 @@ The U4 wasn't identified yet. The list below contains pin- and Vref-compatible a
  P0.21 | 40 | O | GPIO | Bar LED 1 green
  P0.29 | 48 | O | GPIO | Bar LED 1 white
  P0.00 | 4 | O | GPIO | Bar LED 2
- P0.30 | 30 | O | GPIO | Bar LED 3
+ P0.30 | 3 | O | GPIO | Bar LED 3
  P0.14 | 20 | O | GPIO | Bar LED 4
  P0.15 | 21 | IO | UART | Communication bus
 
