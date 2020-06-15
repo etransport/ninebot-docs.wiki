@@ -12,4 +12,5 @@
  P0.03 | 7 | O | GPIO | Headlight
  P0.04 | 8 | IO | GPIO | Display I2C SDA
  P0.05 | 9 | O |GPIO | Display I2C SCL
+ P0.15 | 21 | IO | UART | Communication bus
  
