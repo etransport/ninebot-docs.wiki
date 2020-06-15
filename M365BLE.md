@@ -27,8 +27,8 @@ The U4 wasn't identified yet. The list below contains pin- and Vref-compatible a
 ----- | --- | ---- | ------ | --------
  AIN3 |  6  | AIN  | ADC    | Throttle position sensor
  AIN4 |  7  | AIN  | ADC    | Brake position sensor
- AIN5 |  8  | AIN  | ADC    | ?
- AIN6 |  9  | AIN  | ADC    | ?
+ AIN5 |  8  | AIN  | ADC    | ACH3
+ AIN6 |  9  | AIN  | ADC    | ACH0
  P0.09 | 15 | O | GPIO | Beeper
  P0.10 | 16 | O | GPIO | Headlight
  P0.21 | 40 | O | GPIO | Bar LED 1 green
