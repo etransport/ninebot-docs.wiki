@@ -8,7 +8,7 @@
  AIN2 |  5  | AIN  | ADC    | ACH0
  AIN3 |  6  | AIN  | ADC    | ACH3
  P0.08 | 14 | I | GPIO | Board type (0-Pro/1-Classic)
- P0.25 | 15 | O | GPIO | Beeper
+ P0.25 | 44 | O | GPIO | Beeper
  P0.03 | 7 | O | GPIO | Headlight
  P0.04 | 8 | IO | GPIO | Display I2C SDA
  P0.05 | 9 | O |GPIO | Display I2C SCL
