@@ -46,15 +46,15 @@ Index | Size | Description
  Bit | Description
 ---- | -------
  0 | config valid
- 1 | reg50!=0 - ?
- 2 | n/a
- 3 | n/a
- 4 | ArgFromCmd52 - ? 
- 5 | n/a
- 6 | IsCharging
- 7 | MainState.field_A - ?
- 8 | n/a
- 9 | overvoltage
+ 1 | battery activated
+ 2 | battery charge protection
+ 3 | chraging enabled
+ 4 | register write lock
+ 5 | is discharging
+ 6 | is charging
+ 7 | is charger inserted
+ 8 | undervoltage detected
+ 9 | overvoltage detected
 10 | overheat
 11 | n/a
 12 | n/a
