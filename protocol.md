@@ -32,7 +32,7 @@ Two wire UART 115200 8n1
 * bCmd - command, see below
 * bArg - argument, depends on command type
 * bPayload[] - optional command payload, can be empty
-* wChecksumLE - little-endian checksum, 0xFFFF xor (16-bit sum of bytes <bLen bAddr bCmd bArg bPayload[]>)
+* wChecksumLE - little-endian checksum, 0xFFFF xor (16-bit sum of bytes <bAddr bCmd bArg bPayload[]>)
 
 ### Ninebot
 #### Vehicle network
