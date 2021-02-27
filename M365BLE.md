@@ -3,7 +3,11 @@
  Ref | Name | Manufacturer | Function
 -----|------|--------------|---------
  U1 | nRF51822 | Nordic Semiconductor | Cortex-M0 MCU with BLE
+ U1 | ? | ? | 3.3V LDO "L323"
  U4 | ? | ? | CC step-up white LED driver (5V->up to 36V)
+
+### U1 LDO alternatives
+SGM2019-3.3 "YJ33"
 
 ### U4 alternatives
 The U4 wasn't identified yet. The list below contains pin- and Vref-compatible alternatives:
