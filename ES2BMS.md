@@ -53,11 +53,11 @@ Index | Size | Description
  5 | is discharging
  6 | is charging
  7 | is charger inserted
- 8 | undervoltage detected
+ 8 | discharge error
  9 | overvoltage detected
 10 | overheat
 11 | n/a
 12 | n/a
-13 | n/a
-14 | n/a
+13 | charge error
+14 | deep UV error
 15 | n/a
